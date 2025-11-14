@@ -6,3 +6,6 @@ data/
 *.parquet
 *.tsv
 data/ 
+
+
+.env
