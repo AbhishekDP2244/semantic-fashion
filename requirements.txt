@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+openai
+pinecone-client
+redis
+python-dotenv
+pydantic
+httpx
+tqdm
+orjson
